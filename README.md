@@ -1,5 +1,9 @@
 # CNP44-CHIKV-nsP3-MD-NMR-Hit
 
+This repository is **mothballed** and has been included in the [main CHIKV MD repository](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/wiki) where all future work will be described.
+
+Archive material:
+
 An [SGC]((https://www.thesgc.org/)) Open Chemistry Networks Project 44 is focused on identifying a lead for CHIKV-nsP3-Macrodomain using NMR screening. The project is run as part of the READDI-AViDD consortium.
 
 You contribute synthetic chemistry, and in return, the SGC/READDI offers biology. Together, we can generate tool compounds to understand biology and validate drug targets to help cure disease. Everything is open, with all content governed by a CC-BY-4.0 licence.
